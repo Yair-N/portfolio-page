@@ -1,17 +1,3 @@
-import react from '../public/assets/skills/react.png'
-import redux from '../public/assets/skills/redux.png'
-import node from '../public/assets/skills/node.png'
-import django from '../public/assets/skills/django.png'
-import flask from '../public/assets/skills/flask.png'
-import javascript from '../public/assets/skills/javascript.png'
-import html from '../public/assets/skills/html.png'
-import bootstrap from '../public/assets/skills/bootstrap.png'
-import css from '../public/assets/skills/css.png'
-import tailwind from '../public/assets/skills/tailwind.png'
-import material_ui from '../public/assets/skills/material_ui.png'
-import typescript from '../public/assets/skills/ts-logo-128.png'
-
-
 import ccAutoPlan from '../public/assets/projects/criticalchain/auto-plan.gif'
 import ccDrag from '../public/assets/projects/criticalchain/drag.gif'
 import ccGantt from '../public/assets/projects/criticalchain/gantt.png'
@@ -34,14 +20,12 @@ import spacex from '../public/assets/projects/spacexui.png'
 
 
 export const about = {
-    hero: `With a passion for turning ideas in to responsive, full-fledged
-    web applications using latest technologies.`,
+    hero: `I start from a real problem, shape the idea with the people who live with it,
+    and build the tool that solves it.`,
 
-    me_1: `I specialize in building responsive applications
-    with React.js at the front-end and Node.js or Django at the backend,
-    connecting with databases and other APIs.
-    I'm constantly seeking new challenges and opportunities to grow,
-    and continue to learn and expand my skills.`,
+    me_1: `I'm an independent developer. I look for problems that people deal with every day
+    at work, think them through with them, and carry the solution all the way:
+    from the first idea, through the design, to a tool they use.`,
 
     me_2: `As a former Operations Manager with almost a decade of experience,
     I faced a wide variety of challenges while planning, organizing and 
@@ -54,60 +38,6 @@ export const about = {
 }
 
 
-export const skills = [
-    {
-        image: react,
-        name: "React.js"
-    },
-    {
-        image: redux,
-        name: "Redux.js"
-    },
-    {
-        image: node,
-        name: "Node.js"
-    },
-    {
-        image: django,
-        name: "Django"
-    },
-    {
-        image: javascript,
-        name: "JavaScript"
-    },
-    {
-        image: typescript,
-        name: "TypeScript"
-    },
-    {
-        image: flask,
-        name: "Flask"
-    },
-
-    {
-        image: html,
-        name: "HTML"
-    },
-    {
-        image: css,
-        name: "CSS"
-    },
-    {
-        image: bootstrap,
-        name: "Bootstrap"
-    },
-    {
-        image: tailwind,
-        name: "Tailwind"
-    },
-    {
-        image: material_ui,
-        name: "Material UI"
-    },
-
-
-]
-
 export const navLinks = [
     {
         url: '/#hero',
@@ -116,10 +46,6 @@ export const navLinks = [
     {
         url: '/#about',
         label: "About"
-    },
-    {
-        url: '/#skills',
-        label: "Skills"
     },
     {
         url: '/#projects',
@@ -141,7 +67,6 @@ export const projects = [
         title: 'Critical Chain',
         backgroundImg: ccAutoPlan,
         projectUrl: false,
-        tech: 'Python, FastAPI, React, TypeScript, SQLite',
         description: 'Production scheduling board for job shops: shared machines, people and subcontractors, with automatic planning and drag and drop.',
         gallery: [
             { image: ccAutoPlan, caption: 'Automatic planning of all open work orders' },
@@ -157,7 +82,6 @@ export const projects = [
         title: 'Roshem.et',
         backgroundImg: roshemCapture,
         projectUrl: false,
-        tech: 'React, TypeScript, Firebase',
         description: 'Hebrew task planner for teachers: quick capture, weekly timetable and Google Calendar sync.',
         gallery: [
             { image: roshemCapture, caption: 'Write down what is on your mind, tick off what is done' },
@@ -171,7 +95,6 @@ export const projects = [
         title: 'Hovav Portal',
         backgroundImg: hovavTour,
         projectUrl: false,
-        tech: 'Next.js, TypeScript, Tailwind, Sanity',
         description: 'School news site in Hebrew, the voice of the students, with a content studio for its editors.',
         gallery: [
             { image: hovavTour, caption: 'A tour of the site' },
@@ -184,9 +107,8 @@ export const projects = [
     {
         title: 'Esc - How far do you want to go?',
         backgroundImg: escgif,
-        projectUrl: 'https://github.com/Yair-N/Graduation-project',
-        tech: 'React, Django, Redux, sql',
-        description: 'A Single page app for flight tickets inspiration and search',
+        projectUrl: false,
+        description: 'Inspiration and search for flight tickets',
 
     },
     {
@@ -194,7 +116,6 @@ export const projects = [
         hidden: true,
         backgroundImg: library,
         projectUrl: 'https://yairnotko.pythonanywhere.com/',
-        tech: 'Flask',
         description: 'A Flask application simulating a digital library, fetches the best sellers list from `The New york Times` Api, Styled with Bootstrap',
 
     },
@@ -203,7 +124,6 @@ export const projects = [
         hidden: true,
         backgroundImg: spacex,
         projectUrl: 'https://github.com/Yair-N/another-lesson-learned/tree/master/node/SpaceX-Project',
-        tech: 'Express, Mongo, React, Node.js,AWS, Ducker',
         description: `The app was briefly deployed on a AWS EC2 instance. a web app that displays SpaceX’s 
         historical and future launches providing summarized 
         info on each launch. The data is sourced from r/SpaceX API using restful api
@@ -214,15 +134,14 @@ export const projects = [
         title: 'Pulse systems',
         backgroundImg: workinprog,
         projectUrl: false,
-        tech: 'MERN',
         description: "e-commerce app under construction 'Pulse systems'  is a business that provides  smart home, home theater and audiophile solutions including consulting and planning services as well as Top-tier products available for purchase online",
 
     },
     {
         title: 'Portfolio',
+        hidden: true,
         backgroundImg: portfolio,
         projectUrl: false,
-        tech: 'React JS',
         description: 'My portfolio page is a Next.js app styled with tailwind and hosted on vercel',
     },
 ]

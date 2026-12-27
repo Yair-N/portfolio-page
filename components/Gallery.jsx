@@ -32,7 +32,7 @@ const Gallery = ({ title, description, images, onClose }) => {
                 <p className='pb-6 text-gray-300'>{description}</p>
                 {images.map(({ image, caption }) => (
                     <figure key={caption} className='pb-8'>
-                        <Image className='rounded-xl w-full h-auto' src={image} alt={caption} />
+                        <Image className='rounded-xl w-full h-auto' src={image} alt={caption} unoptimized={image.src.endsWith('.gif')} />
                         <figcaption className='pt-2 text-center text-gray-300'>{caption}</figcaption>
                     </figure>
                 ))}

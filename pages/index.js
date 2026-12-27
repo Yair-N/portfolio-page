@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react"
 
-import { Navbar, Hero, Contact, Projects, Skills, About, Footer, PDFViewer } from '../components'
+import { Navbar, Hero, Contact, Projects, About } from '../components'
 
 import Head from "next/head"
 
@@ -8,7 +8,6 @@ import Head from "next/head"
 export default function Home() {
 
 
-  const [showResume, setShowResume] = useState(false)
   const [dark, setDark] = useState(true)
   const [loaded, setLoaded] = useState(false)
 
@@ -42,20 +41,17 @@ export default function Home() {
 
 
   const body = () => {
-    if (showResume) {
-      return <PDFViewer setShowResume={setShowResume} />
-    }
     return (
       <div >
         <Head>
-          <title>Yair Full-Stack </title>
+          <title>Yair Notkovich | From idea to solution</title>
+          <meta name="description" content="Independent developer. From a real problem, through the idea, to a tool that solves it." />
           <meta name="viewport" content="width=device-width, initial-scale=1" />
           <link rel='icon' href='/favicon.ico' />
         </Head>
-        <Navbar setShowResume={setShowResume} theme={dark} setDark={setDark} />
+        <Navbar theme={dark} setDark={setDark} />
         <Hero />
         <About />
-        <Skills />
         <Projects />
         <Contact />
       </div>

@@ -4,15 +4,14 @@ import { useRouter } from 'next/router';
 
 import React, { useState, useEffect } from 'react';
 import { AiOutlineClose, AiOutlineMail, AiOutlineMenu } from 'react-icons/ai';
-import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
-import { BsFillPersonLinesFill } from 'react-icons/bs';
+import { FaLinkedinIn } from 'react-icons/fa';
 import { MdLightMode, MdDarkMode } from 'react-icons/md'
 
 import { navLinks } from '@/constants';
 import styles, { layout } from '@/styles/style';
 import NavLogo from '../public/assets/YNFS 600.png'
 
-const Navbar = ({ theme, setShowResume, setDark }) => {
+const Navbar = ({ theme, setDark }) => {
 
     const [nav, setNav] = useState(false);
     const [shadow, setShadow] = useState(false);
@@ -38,10 +37,6 @@ const Navbar = ({ theme, setShowResume, setDark }) => {
         };
         window.addEventListener('scroll', handleShadow);
     }, []);
-
-    const resume = (e) => {
-        setShowResume(true)
-    }
 
 
     return (
@@ -72,9 +67,6 @@ const Navbar = ({ theme, setShowResume, setDark }) => {
                                 <Link href={link.url} scroll={false}>{link.label}</Link>
                             </li>
                         ))}
-                        <li className={`navbarLink`}>
-                            <Link href='/' onClick={() => resume()}>Resume</Link>
-                        </li>
                     </ul>
                     {/* Hamburger Icon */}
                     <div
@@ -133,11 +125,6 @@ const Navbar = ({ theme, setShowResume, setDark }) => {
                                     {link.label}
                                 </li>
                             </Link>)}
-                            <Link href='/'>
-                                <li onClick={() => { setNav(false); resume(); }} className={`${layout.sidebar}`}>
-                                    Resume
-                                </li>
-                            </Link>
                         </ul>
                         <div className='pt-40'>
                             <p className='uppercase tracking-widest text-[#5651e5]'>
@@ -153,29 +140,12 @@ const Navbar = ({ theme, setShowResume, setDark }) => {
                                         <FaLinkedinIn />
                                     </div>
                                 </a>
-                                <a
-                                    href='https://github.com/Yair-n'
-                                    target='_blank'
-                                    rel='noreferrer'
-                                >
-                                    <div className='rounded-full shadow-lg shadow-gray-400 p-3 cursor-pointer hover:scale-105 ease-in duration-300'>
-                                        <FaGithub />
-                                    </div>
-                                </a>
                                 <Link href='/#contact'>
                                     <div
                                         onClick={(prev) => setNav(!prev)}
                                         className='rounded-full shadow-lg shadow-gray-400 p-3 cursor-pointer hover:scale-105 ease-in duration-300'
                                     >
                                         <AiOutlineMail />
-                                    </div>
-                                </Link>
-                                <Link href='/'>
-                                    <div
-                                        onClick={(prev) => setNav(!prev)}
-                                        className='rounded-full shadow-lg shadow-gray-400 p-3 cursor-pointer hover:scale-105 ease-in duration-300'
-                                    >
-                                        <BsFillPersonLinesFill />
                                     </div>
                                 </Link>
                             </div>
