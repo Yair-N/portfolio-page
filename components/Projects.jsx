@@ -13,7 +13,7 @@ const Projects = () => {
                 </p>
                 <h2 className='py-4'>What I&apos;ve Built</h2>
                 <div className='grid md:grid-cols-2 gap-8'>
-                    {projects.map((project) => <ProjectItem
+                    {projects.filter(({ hidden }) => !hidden).map((project) => <ProjectItem
                         key={`project_${project.title}`}
                         project={project}
                     // priority={true}
