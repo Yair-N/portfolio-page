@@ -3,13 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "homepage": "",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "deploy": "gh-pages -d build",
-    "tree":"tree -d -I  'node_modules'"
+    "tree": "tree -d -I  'node_modules'"
   },
   "dependencies": {
     "eslint": "8.36.0",
@@ -17,8 +20,7 @@
     "next": "13.2.4",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "react-icons": "^4.8.0",
-    "react-pdf": "^6.2.2"
+    "react-icons": "^4.8.0"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.14",

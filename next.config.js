@@ -3,7 +3,6 @@ const nextConfig = {
   reactStrictMode: true,
   env: {
     PUBLIC_URL: './public',
-    SKILL_IMAGE: './public/assets/skills/',
   }
 }
 

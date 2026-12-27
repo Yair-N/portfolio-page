@@ -2,8 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
 import { AiOutlineMail } from 'react-icons/ai';
-import { BsFillPersonLinesFill } from 'react-icons/bs';
-import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
+import { FaLinkedinIn } from 'react-icons/fa';
 import { HiOutlineChevronDoubleUp } from 'react-icons/hi';
 import ContactImg from '../public/assets/contact.jpg';
 
@@ -28,10 +27,10 @@ const Contact = () => {
                             </div>
                             <div>
                                 <h2 className='py-2'>Yair Notkovich</h2>
-                                <p>Full-Stack Developer</p>
+                                <p>Independent Developer</p>
                                 <p className='py-4'>
-                                    I am open to work, freelance or full-time positions. Contact
-                                    me and let&apos;s talk.
+                                    Have a problem or an idea that needs a solution? Contact me
+                                    and let&apos;s talk.
                                 </p>
                             </div>
                             <div>
@@ -58,23 +57,7 @@ const Contact = () => {
                                             <FaLinkedinIn />
                                         </div>
                                     </a>
-                                    <a
-                                        href='https://github.com/Yair-N'
-                                        target='_blank'
-                                        rel='noreferrer'
-                                    >
-                                        <div className='rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300'>
-                                            <FaGithub />
-                                        </div>
-                                    </a>
 
-                                    {/* <Link href='/resume'>
-
-                                        <div className='rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300'>
-                                            <BsFillPersonLinesFill />
-                                        </div>
-
-                                    </Link> */}
                                 </div>
                             </div>
                         </div>

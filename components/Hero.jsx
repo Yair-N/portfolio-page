@@ -9,13 +9,13 @@ const Hero = (props) => {
 
                 <div>
                     <p className={`uppercase tracking-widest text-sm text-gray-600 dark:text-gray-500 `}>
-                        Let&apos;s get it up and running
+                        From idea to solution
                     </p>
                     <h1 className={`py-4  text-gray-700 dark:text-gray-400`}>
                         Hi, I&apos;m <span className='color-main'>Yair</span>
                     </h1>
                     <h1 className={`py-4 text-gray-700  dark:text-gray-400`}>
-                        I&apos;m a<span className='color-main'> Full-Stack</span> web developer
+                        I&apos;m an <span className='color-main'>independent</span> developer
                     </h1>
                     <p className={`py-4  max-w-[70%] m-auto md:text-[1.3rem] text-[1.5rem] sm:text-center text-left`}>
                         {about.hero}
