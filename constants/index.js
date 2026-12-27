@@ -23,15 +23,16 @@ export const about = {
     hero: `I start from a real problem, shape the idea with the people who live with it,
     and build the tool that solves it.`,
 
-    me_1: `I'm an independent developer. I look for problems that people deal with every day
-    at work, think them through with them, and carry the solution all the way:
-    from the first idea, through the design, to a tool they use.`,
+    me_1: `Some problems can be managed around. Others need to be solved from the ground up.
+    I'm an independent developer, and I take on the second kind:
+    from the first idea, through the design, to a tool that people use.`,
 
-    me_2: `Behind it is almost a decade of managing operations:
-    planning and overseeing the supply chain of high quality components for the aerospace industry,
-    from raw material, engineering, manufacturing, subcontractors and QA to on-time delivery.
-    I know how work really flows between people and teams, where it gets stuck,
-    and what a tool has to do to help. I have a BIG passion for problem solving.`,
+    me_2: `Behind it are over 15 years in manufacturing, operations and product development,
+    from precision machining for the aerospace and defense industries
+    to leading operations at the executive level.
+    Tools I built took on-time delivery from 60% to over 92%.
+    The bottleneck is rarely where it appears. It's usually a gap between engineering and production,
+    or between what's decided and what's understood. That is where I start.`,
 }
 
 
