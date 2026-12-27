@@ -12,6 +12,7 @@ import material_ui from '../public/assets/skills/material_ui.png'
 import typescript from '../public/assets/skills/ts-logo-128.png'
 
 
+import criticalchain from '../public/assets/projects/criticalchain.png'
 import workinprog from '../public/assets/projects/workinprogress.jpg'
 import portfolio from '../public/assets/projects/portfolio.png'
 import library from '../public/assets/projects/library.png'
@@ -123,6 +124,14 @@ export const navLinks = [
 export const projects = [
 
 
+    {
+        title: 'Critical Chain',
+        backgroundImg: criticalchain,
+        projectUrl: false,
+        tech: 'Python, FastAPI, React, TypeScript, SQLite',
+        description: 'Production scheduling board for job shops: many work orders sharing machines, people and subcontractors, with automatic planning and drag and drop.',
+
+    },
     {
         title: 'Esc - How far do you want to go?',
         backgroundImg: escgif,
