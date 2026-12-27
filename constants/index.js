@@ -130,6 +130,7 @@ export const projects = [
     },
     {
         title: 'Pulse systems',
+        hidden: true,
         backgroundImg: workinprog,
         projectUrl: false,
         description: "e-commerce app under construction 'Pulse systems'  is a business that provides  smart home, home theater and audiophile solutions including consulting and planning services as well as Top-tier products available for purchase online",
