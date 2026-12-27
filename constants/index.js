@@ -27,14 +27,11 @@ export const about = {
     at work, think them through with them, and carry the solution all the way:
     from the first idea, through the design, to a tool they use.`,
 
-    me_2: `As a former Operations Manager with almost a decade of experience,
-    I faced a wide variety of challenges while planning, organizing and 
-    overseeing the supply chain of high quality components for the aerospace industry.
-    from raw material, engineering, manufacturing, subcontractors and QA,
-    to on-time delivery, I was responsible for managing several teams and ensuring 
-    that all operations ran smoothly to produce timely delivery of high-quality results.
-    I believe this experience has made me a well rounded person with a BIG passion for 
-    problem solving.`,
+    me_2: `Behind it is almost a decade of managing operations:
+    planning and overseeing the supply chain of high quality components for the aerospace industry,
+    from raw material, engineering, manufacturing, subcontractors and QA to on-time delivery.
+    I know how work really flows between people and teams, where it gets stuck,
+    and what a tool has to do to help. I have a BIG passion for problem solving.`,
 }
 
 
